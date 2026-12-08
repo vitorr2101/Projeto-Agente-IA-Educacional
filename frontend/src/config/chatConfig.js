@@ -1,6 +1,6 @@
 // chatConfig.js - Configuration for EduPlan AI interface
 
-const DEFAULT_WEBHOOK_URL = import.meta.env.VITE_N8N_WEBHOOK_URL || 'https://ea3-ai-vaguetti.app.n8n.cloud/webhook/eduplan';
+const DEFAULT_WEBHOOK_URL = import.meta.env.VITE_N8N_WEBHOOK_URL || 'https://vaguetti-apresentar-ea3.app.n8n.cloud/webhook-test/eduplan';
 
 export const chatConfig = {
   bot: {
