@@ -50,7 +50,7 @@ cp .env.example .env
 ```
 Conteúdo padrão:
 ```env
-VITE_N8N_WEBHOOK_URL=https://vaguetti-apresentar-ea3.app.n8n.cloud/webhook-test/eduplan
+VITE_N8N_WEBHOOK_URL=https://vaguetti-apresentar-ea3.app.n8n.cloud/webhook/eduplan
 ```
 
 ### 3. Rodar em modo de desenvolvimento
@@ -79,5 +79,5 @@ O projeto já está 100% configurado para o Cloudflare Pages (`public/_redirects
    - **Build command:** `npm run build`
    - **Build output directory:** `dist`
 4. Em **Environment variables**, adicione (opcional, se diferente do padrão):
-   - `VITE_N8N_WEBHOOK_URL`: `https://vaguetti-apresentar-ea3.app.n8n.cloud/webhook-test/eduplan`
+   - `VITE_N8N_WEBHOOK_URL`: `https://vaguetti-apresentar-ea3.app.n8n.cloud/webhook/eduplan`
 5. Clique em **Save and Deploy**. Pronto!
